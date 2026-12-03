@@ -32,6 +32,7 @@ loom {
             getRunDirectory().set(clientDir)
 
             jvmArguments.add("-Ddevauth.enabled=" + "${devauth_enabled}")
+            jvmArguments.add("-XX:+AllowEnhancedClassRedefinition")
         }
         server {
             server()
