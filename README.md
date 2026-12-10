@@ -15,4 +15,4 @@ It just removes fog from the game. That's it.
 
 ---
 
-Created by Dillon8775.
+Created by Dillon8775. All rights reserved unless explicitly stated.
